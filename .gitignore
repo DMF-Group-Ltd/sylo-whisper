@@ -1,0 +1,6 @@
+node_modules
+dist
+.next
+*.tsbuildinfo
+examples/demo/next-env.d.ts
+release

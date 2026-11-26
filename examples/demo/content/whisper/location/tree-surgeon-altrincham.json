@@ -1,0 +1,18 @@
+{
+  "whisper": 1,
+  "type": "location",
+  "path": "/tree-surgeon-altrincham/",
+  "data": {
+    "area": "Altrincham",
+    "metaTitle": "Tree surgeon in Altrincham | Demo Tree Care",
+    "metaDescription": "Demo copy for an approved page that lives in the site's own repo.",
+    "h1": "Tree surgeon in Altrincham",
+    "intro": "This page was approved in SYLO and is now an ordinary file in the site's code.",
+    "sections": [
+      { "heading": "Tree work in Altrincham", "paragraphs": ["We look after trees across Altrincham and the villages around it."] }
+    ],
+    "faqs": [{ "q": "Do you clear up afterwards?", "a": "Yes. We leave the site as we found it." }],
+    "structuredData": [{ "@context": "https://schema.org", "@type": "LocalBusiness", "name": "Demo Tree Care", "areaServed": "Altrincham" }]
+  },
+  "approved": { "by": "Jo Smith", "at": "2026-11-26T10:48:00.000Z" }
+}
